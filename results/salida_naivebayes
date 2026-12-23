@@ -1,0 +1,967 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.bayes.NaiveBayes 
+Relation:     resenas_banco_36-weka.filters.unsupervised.attribute.StringToWordVector-R1-W1000-prune-rate-1.0-C-T-I-N0-L-stemmerweka.core.stemmers.NullStemmer-stopwords-handlerweka.core.stopwords.Null-M1-tokenizerweka.core.tokenizers.WordTokenizer -delimiters " \r\n\t.,;:\'\"()?!"
+Instances:    37
+Attributes:   154
+              [list of attributes omitted]
+Test mode:    split 70.0% train, remainder test
+
+=== Classifier model (full training set) ===
+
+Naive Bayes Classifier
+
+                     Class
+Attribute         positiva negativa
+                    (0.49)   (0.51)
+====================================
+acreditado
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+activar
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+actualizaciones
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+agencia
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+al
+  mean               0.0857   0.2435
+  std. dev.          0.3532   0.5623
+  weight sum             18       19
+  precision           1.542    1.542
+
+amable
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+app
+  mean               0.1713   0.1623
+  std. dev.          0.4846   0.4732
+  weight sum             18       19
+  precision           1.542    1.542
+
+aprobaron
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+asesor
+  mean               0.2247        0
+  std. dev.          0.6356   0.3371
+  weight sum             18       19
+  precision          2.0224   2.0224
+
+atencion
+  mean               0.1713   0.1623
+  std. dev.          0.4846   0.4732
+  weight sum             18       19
+  precision           1.542    1.542
+
+banca
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+buen
+  mean               0.2247        0
+  std. dev.          0.6356   0.3371
+  weight sum             18       19
+  precision          2.0224   2.0224
+
+buena
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+caidas
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+cajeros
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+cargos
+  mean               0.1124   0.1064
+  std. dev.          0.4633   0.4516
+  weight sum             18       19
+  precision          2.0224   2.0224
+
+chat
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+clara
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+claras
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+clave
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+comisiones
+  mean               0.1124   0.1064
+  std. dev.          0.4633   0.4516
+  weight sum             18       19
+  precision          2.0224   2.0224
+
+compras
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+con
+  mean                0.257   0.0812
+  std. dev.          0.5747   0.3443
+  weight sum             18       19
+  precision           1.542    1.542
+
+conforme
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+cordial
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+credito
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+de
+  mean               0.2102   0.1991
+  std. dev.          0.4699   0.4598
+  weight sum             18       19
+  precision          1.2609   1.2609
+
+debito
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+del
+  mean               0.1124   0.1064
+  std. dev.          0.4633   0.4516
+  weight sum             18       19
+  precision          2.0224   2.0224
+
+demoras
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+deposito
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+dinamica
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+disponibles
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+efectivo
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+el
+  mean               0.1713   0.1623
+  std. dev.          0.4846   0.4732
+  weight sum             18       19
+  precision           1.542    1.542
+
+en
+  mean               0.2949   0.1676
+  std. dev.          0.4755   0.3871
+  weight sum             18       19
+  precision          1.0615   1.0615
+
+estable
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+excelente
+  mean               0.2247        0
+  std. dev.          0.6356   0.3371
+  weight sum             18       19
+  precision          2.0224   2.0224
+
+experiencia
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+explico
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+facil
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+filas
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+funciona
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+inmediata
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+instante
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+interbancarias
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+interfaz
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+internacionales
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+la
+  mean               0.1401   0.2655
+  std. dev.          0.3963   0.5141
+  weight sum             18       19
+  precision          1.2609   1.2609
+
+largas
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+me
+  mean               0.0857   0.2435
+  std. dev.          0.3532   0.5623
+  weight sum             18       19
+  precision           1.542    1.542
+
+mi
+  mean               0.1935   0.0917
+  std. dev.          0.5473   0.3888
+  weight sum             18       19
+  precision          1.7414   1.7414
+
+mis
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+movil
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+movimientos
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+muy
+  mean               0.3083    0.073
+  std. dev.          0.5768   0.3098
+  weight sum             18       19
+  precision          1.3873   1.3873
+
+notificaciones
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+ocultos
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+paciencia
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+para
+  mean               0.0967   0.1833
+  std. dev.          0.3989   0.5344
+  weight sum             18       19
+  precision          1.7414   1.7414
+
+por
+  mean               0.1124   0.1064
+  std. dev.          0.4633   0.4516
+  weight sum             18       19
+  precision          2.0224   2.0224
+
+problema
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+programa
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+puntos
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+rapidas
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+rapido
+  mean               0.2247        0
+  std. dev.          0.6356   0.3371
+  weight sum             18       19
+  precision          2.0224   2.0224
+
+real
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+recientes
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+renovando
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+resolvio
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+respaldo
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+revisar
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+servicio
+  mean               0.1124   0.1064
+  std. dev.          0.4633   0.4516
+  weight sum             18       19
+  precision          2.0224   2.0224
+
+siempre
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+sin
+  mean               0.2178   0.2579
+  std. dev.          0.4074   0.4315
+  weight sum             18       19
+  precision          0.9799   0.9799
+
+solucion
+  mean               0.1124   0.1064
+  std. dev.          0.4633   0.4516
+  weight sum             18       19
+  precision          2.0224   2.0224
+
+soporte
+  mean               0.0967   0.1833
+  std. dev.          0.3989   0.5344
+  weight sum             18       19
+  precision          1.7414   1.7414
+
+tarjeta
+  mean               0.1713   0.1623
+  std. dev.          0.4846   0.4732
+  weight sum             18       19
+  precision           1.542    1.542
+
+tiempo
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+todo
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+transferencias
+  mean               0.2247        0
+  std. dev.          0.6356   0.3371
+  weight sum             18       19
+  precision          2.0224   2.0224
+
+utiles
+  mean                0.139        0
+  std. dev.          0.5733   0.4171
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+y
+  mean               0.3538   0.1117
+  std. dev.          0.5004   0.3258
+  weight sum             18       19
+  precision          1.0615   1.0615
+
+altas
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+aplicacion
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+atienden
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+aviso
+  mean                    0   0.2129
+  std. dev.          0.3371   0.6207
+  weight sum             18       19
+  precision          2.0224   2.0224
+
+ayer
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+bloqueo
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+burocracia
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+caido
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+cajero
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+cancelar
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+cierra
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+cliente
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+cobro
+  mean                    0   0.2129
+  std. dev.          0.3371   0.6207
+  weight sum             18       19
+  precision          2.0224   2.0224
+
+codigos
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+confirmar
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+congelada
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+consultar
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+cortaron
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+cuando
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+cuenta
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+deficiente
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+deja
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+demasiada
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+desde
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+documentos
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+duplicado
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+error
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+espera
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+explicacion
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+hay
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+horas
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+iniciar
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+injustificado
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+intentar
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+justo
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+lenta
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+llamada
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+llegan
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+lleva
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+los
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+mala
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+mantenimiento
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+nadie
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+necesitaba
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+no
+  mean                    0   0.3651
+  std. dev.          0.2312   0.6109
+  weight sum             18       19
+  precision          1.3873   1.3873
+
+nunca
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+pagar
+  mean                    0   0.2129
+  std. dev.          0.3371   0.6207
+  weight sum             18       19
+  precision          2.0224   2.0224
+
+pesima
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+previo
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+puedo
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+que
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+quedo
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+reclamo
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+reconocidos
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+respuesta
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+retenida
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+reverso
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+saldo
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+se
+  mean                    0   0.2129
+  std. dev.          0.3371   0.6207
+  weight sum             18       19
+  precision          2.0224   2.0224
+
+semanas
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+sesion
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+sistema
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+sms
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+sola
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+telefonica
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+transferencia
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+transferir
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+una
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+validacion
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+ventanilla
+  mean                    0   0.1317
+  std. dev.          0.4171   0.5589
+  weight sum             18       19
+  precision          2.5029   2.5029
+
+
+
+Time taken to build model: 0.01 seconds
+
+=== Evaluation on test split ===
+
+Time taken to test model on test split: 0 seconds
+
+=== Summary ===
+
+Correctly Classified Instances           7               63.6364 %
+Incorrectly Classified Instances         4               36.3636 %
+Kappa statistic                          0.2903
+Mean absolute error                      0.4206
+Root mean squared error                  0.579 
+Relative absolute error                 82.5104 %
+Root relative squared error            113.3205 %
+Total Number of Instances               11     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.750    0.429    0.500      0.750    0.600      0.311    0.571     0.591     positiva
+                 0.571    0.250    0.800      0.571    0.667      0.311    0.571     0.685     negativa
+Weighted Avg.    0.636    0.315    0.691      0.636    0.642      0.311    0.571     0.651     
+
+=== Confusion Matrix ===
+
+ a b   <-- classified as
+ 3 1 | a = positiva
+ 3 4 | b = negativa
+

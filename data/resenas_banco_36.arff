@@ -1,0 +1,43 @@
+@relation resenas_banco_36
+
+@attribute texto string
+@attribute polaridad {positiva, negativa}
+
+@data
+"Excelente atencion y transferencias rapidas en la app", positiva
+"Muy buen servicio del asesor, resolvio mi problema", positiva
+"Buena tarjeta y comisiones claras", positiva
+"La app funciona rapido y sin caidas", positiva
+"Soporte amable por chat y solucion inmediata", positiva
+"Deposito acreditado al instante sin cargos ocultos", positiva
+"Me aprobaron el credito muy rapido", positiva
+"Interfaz clara para revisar mis movimientos", positiva
+"Cajeros siempre disponibles y con efectivo", positiva
+"Excelente experiencia renovando mi tarjeta de debito", positiva
+"Notificaciones en tiempo real muy utiles", positiva
+"Buen respaldo en compras internacionales", positiva
+"Atencion cordial en agencia y sin filas largas", positiva
+"Transferencias interbancarias sin demoras", positiva
+"Muy conforme con el programa de puntos", positiva
+"Clave dinamica facil de activar", positiva
+"Banca movil estable en actualizaciones recientes", positiva
+"Asesor explico todo con paciencia", positiva
+"La aplicacion se cierra sola y no puedo pagar", negativa
+"Pesima espera en ventanilla, nunca atienden", negativa
+"Cobro duplicado sin respuesta del soporte", negativa
+"No me deja iniciar sesion desde ayer", negativa
+"Comisiones altas que nadie me aviso", negativa
+"Bloqueo de tarjeta sin previo aviso", negativa
+"Transferencia retenida por horas sin explicacion", negativa
+"Mala atencion telefonica, me cortaron la llamada", negativa
+"El reclamo lleva semanas sin solucion", negativa
+"Cajero se quedo con mi tarjeta y no hay soporte", negativa
+"Error al consultar el saldo en la app", negativa
+"Cobro de mantenimiento injustificado", negativa
+"Sistema caido justo cuando necesitaba pagar", negativa
+"Muy lenta la validacion de documentos", negativa
+"No llegan los codigos SMS para confirmar", negativa
+"Cargos no reconocidos sin reverso", negativa
+"Servicio deficiente en atencion al cliente", negativa
+"Demasiada burocracia para cancelar una cuenta", negativa
+"App congelada al intentar transferir", negativa

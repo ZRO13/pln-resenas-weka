@@ -1,0 +1,195 @@
+@relation 'resenas_banco_36-weka.filters.unsupervised.attribute.StringToWordVector-R1-W1000-prune-rate-1.0-C-T-I-N0-L-stemmerweka.core.stemmers.NullStemmer-stopwords-handlerweka.core.stopwords.Null-M1-tokenizerweka.core.tokenizers.WordTokenizer -delimiters \" \\r\\n\\t.,;:\\\'\\\"()?!\"'
+
+@attribute polaridad {positiva,negativa}
+@attribute acreditado numeric
+@attribute activar numeric
+@attribute actualizaciones numeric
+@attribute agencia numeric
+@attribute al numeric
+@attribute amable numeric
+@attribute app numeric
+@attribute aprobaron numeric
+@attribute asesor numeric
+@attribute atencion numeric
+@attribute banca numeric
+@attribute buen numeric
+@attribute buena numeric
+@attribute caidas numeric
+@attribute cajeros numeric
+@attribute cargos numeric
+@attribute chat numeric
+@attribute clara numeric
+@attribute claras numeric
+@attribute clave numeric
+@attribute comisiones numeric
+@attribute compras numeric
+@attribute con numeric
+@attribute conforme numeric
+@attribute cordial numeric
+@attribute credito numeric
+@attribute de numeric
+@attribute debito numeric
+@attribute del numeric
+@attribute demoras numeric
+@attribute deposito numeric
+@attribute dinamica numeric
+@attribute disponibles numeric
+@attribute efectivo numeric
+@attribute el numeric
+@attribute en numeric
+@attribute estable numeric
+@attribute excelente numeric
+@attribute experiencia numeric
+@attribute explico numeric
+@attribute facil numeric
+@attribute filas numeric
+@attribute funciona numeric
+@attribute inmediata numeric
+@attribute instante numeric
+@attribute interbancarias numeric
+@attribute interfaz numeric
+@attribute internacionales numeric
+@attribute la numeric
+@attribute largas numeric
+@attribute me numeric
+@attribute mi numeric
+@attribute mis numeric
+@attribute movil numeric
+@attribute movimientos numeric
+@attribute muy numeric
+@attribute notificaciones numeric
+@attribute ocultos numeric
+@attribute paciencia numeric
+@attribute para numeric
+@attribute por numeric
+@attribute problema numeric
+@attribute programa numeric
+@attribute puntos numeric
+@attribute rapidas numeric
+@attribute rapido numeric
+@attribute real numeric
+@attribute recientes numeric
+@attribute renovando numeric
+@attribute resolvio numeric
+@attribute respaldo numeric
+@attribute revisar numeric
+@attribute servicio numeric
+@attribute siempre numeric
+@attribute sin numeric
+@attribute solucion numeric
+@attribute soporte numeric
+@attribute tarjeta numeric
+@attribute tiempo numeric
+@attribute todo numeric
+@attribute transferencias numeric
+@attribute utiles numeric
+@attribute y numeric
+@attribute altas numeric
+@attribute aplicacion numeric
+@attribute atienden numeric
+@attribute aviso numeric
+@attribute ayer numeric
+@attribute bloqueo numeric
+@attribute burocracia numeric
+@attribute caido numeric
+@attribute cajero numeric
+@attribute cancelar numeric
+@attribute cierra numeric
+@attribute cliente numeric
+@attribute cobro numeric
+@attribute codigos numeric
+@attribute confirmar numeric
+@attribute congelada numeric
+@attribute consultar numeric
+@attribute cortaron numeric
+@attribute cuando numeric
+@attribute cuenta numeric
+@attribute deficiente numeric
+@attribute deja numeric
+@attribute demasiada numeric
+@attribute desde numeric
+@attribute documentos numeric
+@attribute duplicado numeric
+@attribute error numeric
+@attribute espera numeric
+@attribute explicacion numeric
+@attribute hay numeric
+@attribute horas numeric
+@attribute iniciar numeric
+@attribute injustificado numeric
+@attribute intentar numeric
+@attribute justo numeric
+@attribute lenta numeric
+@attribute llamada numeric
+@attribute llegan numeric
+@attribute lleva numeric
+@attribute los numeric
+@attribute mala numeric
+@attribute mantenimiento numeric
+@attribute nadie numeric
+@attribute necesitaba numeric
+@attribute no numeric
+@attribute nunca numeric
+@attribute pagar numeric
+@attribute pesima numeric
+@attribute previo numeric
+@attribute puedo numeric
+@attribute que numeric
+@attribute quedo numeric
+@attribute reclamo numeric
+@attribute reconocidos numeric
+@attribute respuesta numeric
+@attribute retenida numeric
+@attribute reverso numeric
+@attribute saldo numeric
+@attribute se numeric
+@attribute semanas numeric
+@attribute sesion numeric
+@attribute sistema numeric
+@attribute sms numeric
+@attribute sola numeric
+@attribute telefonica numeric
+@attribute transferencia numeric
+@attribute transferir numeric
+@attribute una numeric
+@attribute validacion numeric
+@attribute ventanilla numeric
+
+@data
+{7 1.541992,10 1.541992,36 1.061539,38 2.022445,49 1.260945,65 2.502898,81 2.022445,83 1.061539}
+{9 2.022445,12 2.022445,29 2.022445,52 1.741398,56 1.38732,62 2.502898,70 2.502898,73 2.022445}
+{13 2.502898,19 2.502898,21 2.022445,78 1.541992,83 1.061539}
+{7 1.541992,14 2.502898,43 2.502898,49 1.260945,66 2.022445,75 0.979898,83 1.061539}
+{6 2.502898,17 2.502898,44 2.502898,61 2.022445,76 2.022445,77 1.741398,83 1.061539}
+{1 2.502898,5 1.541992,16 2.022445,31 2.502898,45 2.502898,58 2.502898,75 0.979898}
+{8 2.502898,26 2.502898,35 1.541992,51 1.541992,56 1.38732,66 2.022445}
+{18 2.502898,47 2.502898,53 2.502898,55 2.502898,60 1.741398,72 2.502898}
+{15 2.502898,23 1.541992,33 2.502898,34 2.502898,74 2.502898,83 1.061539}
+{27 1.260945,28 2.502898,38 2.022445,39 2.502898,52 1.741398,69 2.502898,78 1.541992}
+{36 1.061539,56 1.38732,57 2.502898,67 2.502898,79 2.502898,82 2.502898}
+{12 2.022445,22 2.502898,36 1.061539,48 2.502898,71 2.502898}
+{4 2.502898,10 1.541992,25 2.502898,36 1.061539,42 2.502898,50 2.502898,75 0.979898,83 1.061539}
+{30 2.502898,46 2.502898,75 0.979898,81 2.022445}
+{23 1.541992,24 2.502898,27 1.260945,35 1.541992,56 1.38732,63 2.502898,64 2.502898}
+{2 2.502898,20 2.502898,27 1.260945,32 2.502898,41 2.502898}
+{3 2.502898,11 2.502898,36 1.061539,37 2.502898,54 2.502898,68 2.502898}
+{9 2.022445,23 1.541992,40 2.502898,59 2.502898,80 2.502898}
+{0 negativa,49 1.260945,83 1.061539,85 2.502898,94 2.502898,128 1.38732,130 2.022445,133 2.502898,142 2.022445,147 2.502898}
+{0 negativa,36 1.061539,86 2.502898,111 2.502898,129 2.502898,131 2.502898,153 2.502898}
+{0 negativa,29 2.022445,75 0.979898,77 1.741398,96 2.022445,109 2.502898,138 2.502898}
+{0 negativa,51 1.541992,88 2.502898,105 2.502898,107 2.502898,115 2.502898,128 1.38732,144 2.502898}
+{0 negativa,21 2.022445,51 1.541992,84 2.502898,87 2.022445,126 2.502898,134 2.502898}
+{0 negativa,27 1.260945,75 0.979898,78 1.541992,87 2.022445,89 2.502898,132 2.502898}
+{0 negativa,61 2.022445,75 0.979898,112 2.502898,114 2.502898,139 2.502898,149 2.502898}
+{0 negativa,10 1.541992,49 1.260945,51 1.541992,101 2.502898,120 2.502898,124 2.502898,148 2.502898}
+{0 negativa,35 1.541992,75 0.979898,76 2.022445,122 2.502898,136 2.502898,143 2.502898}
+{0 negativa,23 1.541992,52 1.741398,77 1.741398,78 1.541992,83 1.061539,92 2.502898,113 2.502898,128 1.38732,135 2.502898,142 2.022445}
+{0 negativa,5 1.541992,7 1.541992,35 1.541992,36 1.061539,49 1.260945,100 2.502898,110 2.502898,141 2.502898}
+{0 negativa,27 1.260945,96 2.022445,116 2.502898,125 2.502898}
+{0 negativa,91 2.502898,102 2.502898,118 2.502898,127 2.502898,130 2.022445,145 2.502898}
+{0 negativa,27 1.260945,49 1.260945,56 1.38732,108 2.502898,119 2.502898,152 2.502898}
+{0 negativa,60 1.741398,97 2.502898,98 2.502898,121 2.502898,123 2.502898,128 1.38732,146 2.502898}
+{0 negativa,16 2.022445,75 0.979898,128 1.38732,137 2.502898,140 2.502898}
+{0 negativa,5 1.541992,10 1.541992,36 1.061539,73 2.022445,95 2.502898,104 2.502898}
+{0 negativa,60 1.741398,90 2.502898,93 2.502898,103 2.502898,106 2.502898,151 2.502898}
+{0 negativa,5 1.541992,7 1.541992,99 2.502898,117 2.502898,150 2.502898}
